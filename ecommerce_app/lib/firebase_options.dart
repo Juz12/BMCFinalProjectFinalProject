@@ -50,19 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDIQ_Q64TqqDeYFyJW55WMGEVHpdsUR8ow',
-    appId: '1:883466992267:web:7dca3ef92579ded9e8f28e',
-    messagingSenderId: '883466992267',
-    projectId: 'flutter-auth-app-46eeb',
-    authDomain: 'flutter-auth-app-46eeb.firebaseapp.com',
-    storageBucket: 'flutter-auth-app-46eeb.firebasestorage.app',
+    apiKey: 'AIzaSyCCfvgN6gJ5uM6yS73D9MUeCLWQ-hNSsho',
+    appId: '1:475925989651:web:7aa06cdf9d9c0febec72e6',
+    messagingSenderId: '475925989651',
+    projectId: 'my-ecommerce-app-123-c4b6f',
+    authDomain: 'my-ecommerce-app-123-c4b6f.firebaseapp.com',
+    storageBucket: 'my-ecommerce-app-123-c4b6f.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDGUWUkFone-ry7m5kx6LNzhmxMISwwZYE',
-    appId: '1:883466992267:android:6fca9b5ebaf88881e8f28e',
-    messagingSenderId: '883466992267',
-    projectId: 'flutter-auth-app-46eeb',
-    storageBucket: 'flutter-auth-app-46eeb.firebasestorage.app',
+    apiKey: 'AIzaSyAWcwiERRwIqPVIOnDMsC_uWcJnrqh57Uo',
+    appId: '1:475925989651:android:9bb7431b6f51ae7fec72e6',
+    messagingSenderId: '475925989651',
+    projectId: 'my-ecommerce-app-123-c4b6f',
+    storageBucket: 'my-ecommerce-app-123-c4b6f.firebasestorage.app',
   );
 }
