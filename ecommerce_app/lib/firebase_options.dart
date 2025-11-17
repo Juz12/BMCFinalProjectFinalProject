@@ -25,22 +25,19 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+              'you can reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+              'you can reconfigure this by running the FlutterFire CLI again.',
         );
       case TargetPlatform.windows:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for windows - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
+              'you can reconfigure this by running the FlutterFire CLI again.',
         );
       default:
         throw UnsupportedError(
@@ -50,19 +47,29 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCCfvgN6gJ5uM6yS73D9MUeCLWQ-hNSsho',
-    appId: '1:475925989651:web:7aa06cdf9d9c0febec72e6',
-    messagingSenderId: '475925989651',
-    projectId: 'my-ecommerce-app-123-c4b6f',
-    authDomain: 'my-ecommerce-app-123-c4b6f.firebaseapp.com',
-    storageBucket: 'my-ecommerce-app-123-c4b6f.firebasestorage.app',
+    apiKey: 'AIzaSyDIQ_Q64TqqDeYFyJW55WMGEVHpdsUR8ow',
+    appId: '1:883466992267:web:7dca3ef92579ded9e8f28e',
+    messagingSenderId: '883466992267',
+    projectId: 'flutter-auth-app-46eeb',
+    authDomain: 'flutter-auth-app-46eeb.firebaseapp.com',
+    storageBucket: 'flutter-auth-app-46eeb.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAWcwiERRwIqPVIOnDMsC_uWcJnrqh57Uo',
-    appId: '1:475925989651:android:9bb7431b6f51ae7fec72e6',
-    messagingSenderId: '475925989651',
-    projectId: 'my-ecommerce-app-123-c4b6f',
-    storageBucket: 'my-ecommerce-app-123-c4b6f.firebasestorage.app',
+    apiKey: 'AIzaSyDGUWUkFone-ry7m5kx6LNzhmxMISwwZYE',
+    appId: '1:883466992267:android:6fca9b5ebaf88881e8f28e',
+    messagingSenderId: '883466992267',
+    projectId: 'flutter-auth-app-46eeb',
+    storageBucket: 'flutter-auth-app-46eeb.firebasestorage.app',
   );
+
+  static const FirebaseOptions windows = FirebaseOptions(
+    apiKey: 'AIzaSyDIQ_Q64TqqDeYFyJW55WMGEVHpdsUR8ow',
+    appId: '1:883466992267:web:a5ceb9f0f822f006e8f28e',
+    messagingSenderId: '883466992267',
+    projectId: 'flutter-auth-app-46eeb',
+    authDomain: 'flutter-auth-app-46eeb.firebaseapp.com',
+    storageBucket: 'flutter-auth-app-46eeb.firebasestorage.app',
+  );
+
 }
